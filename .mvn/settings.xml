@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Settings próprio do pfin-api: usa o Maven Central diretamente,
+  ignorando o mirror corporativo definido em ~/.m2/settings.xml.
+  O repositório local (~/.m2/repository) continua o mesmo.
+-->
+<settings xmlns="http://maven.apache.org/SETTINGS/1.2.0"
+          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:schemaLocation="http://maven.apache.org/SETTINGS/1.2.0 https://maven.apache.org/xsd/settings-1.2.0.xsd">
+  <mirrors/>
+</settings>
